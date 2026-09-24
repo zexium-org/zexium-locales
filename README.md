@@ -1,0 +1,8 @@
+<div align="center">
+    <img src="./assets/icon.svg" alt="" width="128" align="center" />
+    <h1 align="center">NeoUtl Locales</h1>
+</div>
+
+NeoUtlの翻訳です。詳細な翻訳方法はNeoUtl Wikiをご覧下さい。
+
+現在は日本語の原本と英語の例のみが含まれています。
