@@ -7,5 +7,5 @@ NeoUtlの翻訳です。詳細な翻訳方法はNeoUtl Wikiをご覧下さい。
 
 現在は日本語の原本と英語の例のみが含まれています。
 
-# ライセンス
-CC0 1.0です。
+## ライセンス
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt)です。
