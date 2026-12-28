@@ -1,7 +1,10 @@
-<div align="center">
-    <img src="https://codeberg.org/TeamNeoUtl/neoutl-branding/raw/branch/main/locales/icon.svg" alt="" width="128" align="center" />
+<p align="center">
+    <img src="https://raw.githubusercontent.com/zexium-org/zexium-branding/refs/heads/main/locales/icon.svg" alt="" width="128" align="center" />
+</p>
+
+<p align="center">
     <h1 align="center">NeoUtl Locales</h1>
-</div>
+</p>
 
 NeoUtlの翻訳です。詳細な翻訳方法はNeoUtl Wikiをご覧下さい。
 
