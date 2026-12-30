@@ -200,6 +200,7 @@
 "[zexium-video-decoder][非対応] ngpuデバイス未取得、昇格スキップ": "[zexium-video-decoder][非対応] ngpuデバイス未取得、昇格スキップ"
 "[zexium-video-decoder][非対応] probe判定: {} ({failure:?}) open失敗: {e}": "[zexium-video-decoder][非対応] probe判定: {} ({failure:?}) open失敗: {e}"
 "a = 'x\"y' b = \"文言\"": "a = 'x\"y' b = \"文言\""
+"bindless ID がありません": "bindless ID がありません"
 "cargo build 起動失敗": "cargo build 起動失敗"
 "channels未定義": "channels未定義"
 "codec_params未定義": "codec_params未定義"
