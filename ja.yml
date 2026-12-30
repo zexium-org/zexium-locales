@@ -50,6 +50,7 @@
 "[Zexium] {} を読めません: {err}": "[Zexium] {} を読めません: {err}"
 "[Zexium] イージングエンジン登録: %{arg0} (%{arg1})": "[Zexium] イージングエンジン登録: %{arg0} (%{arg1})"
 "[Zexium] イージングエンジン読み込み失敗 %{arg0}: %{arg1}": "[Zexium] イージングエンジン読み込み失敗 %{arg0}: %{arg1}"
+"[Zexium] ウィンドウを開けません: {error}": "[Zexium] ウィンドウを開けません: {error}"
 "[Zexium] エフェクト %{arg0} は実行経路が無いため未実行": "[Zexium] エフェクト %{arg0} は実行経路が無いため未実行"
 "[Zexium] エフェクトID重複、除外: %{arg0}": "[Zexium] エフェクトID重複、除外: %{arg0}"
 "[Zexium] エフェクトプラグイン '{}' のsetup_accelerator失敗: code={code}": "[Zexium] エフェクトプラグイン '{}' のsetup_accelerator失敗: code={code}"
