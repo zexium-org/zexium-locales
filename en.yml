@@ -84,3 +84,5 @@
 "回転": "Rotate"
 "横": "W"
 "縦": "H"
+"配置が重なります": "Objects would overlap"
+"移動先にオブジェクトがあります": "The destination already has objects"
